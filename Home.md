@@ -1,4 +1,4 @@
 Welcome to the MiniAmazon wiki!
 
 
-[[Authentication workflow]] explains the design and implementation of authentication.
+[[Authentication & Authorization via JWT]] explains the design and implementation of authentication. 

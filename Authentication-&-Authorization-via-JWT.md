@@ -8,6 +8,10 @@ In **MiniAmazon**, we use **JSON Web Tokens (JWT)** for secure, stateless authen
 - **Simplicity vs. Security**: While more complex strategies (like Refresh Tokens or HttpOnly Cookies) offer higher security, we opted for the Standard JWT + LocalStorage approach to maintain a lean codebase for the training phase
 
 
+## JWT Authentication
+
+<img width="1647" height="903" alt="tmp" src="https://github.com/user-attachments/assets/b14d621f-a8b1-496e-ad8b-efb68e96a6a6" />
+
 
 ## Sign-in Flow
 The Sign-in Flow serves as the primary entry point for users to access the MiniAmazon platform. It is designed as a secure, automated loop that ensures users are authenticated and then directed to the correct environment based on their specific account permissions. The whole process involves the interaction between the user, the client-side application, and the server-side API.
